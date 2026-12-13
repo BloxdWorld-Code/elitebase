@@ -5,4 +5,4 @@ compatibility_date = "2024-09-23"
 [[d1_databases]]
 binding = "DB"
 database_name = "elitebase-core"
-database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+database_id = "49c7cf52-75e9-4a9c-94af-24f9049581e1"
